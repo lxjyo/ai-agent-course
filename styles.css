@@ -1,0 +1,124 @@
+:root {
+  --bg: #f6f8f8;
+  --card: #ffffff;
+  --text: #1c2b2d;
+  --muted: #5b6d70;
+  --line: #d5e3e4;
+  --accent: #007b86;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.hero,
+main,
+.lesson-page {
+  width: min(880px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 48px 0 16px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.3;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+}
+
+h2 {
+  margin: 32px 0 16px;
+  font-size: 22px;
+}
+
+.lead,
+.status,
+.weeks,
+.lessons span,
+.lesson-page p {
+  color: var(--muted);
+}
+
+.status {
+  display: inline-block;
+  margin: 16px 0 0;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--accent);
+}
+
+.lessons,
+.weeks {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lessons li + li,
+.weeks li + li {
+  margin-top: 10px;
+}
+
+.lessons a,
+.weeks li,
+.card {
+  display: block;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: inherit;
+  text-decoration: none;
+}
+
+.lessons strong,
+.weeks strong {
+  display: block;
+  color: var(--text);
+}
+
+.lessons span {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.lesson-page {
+  padding: 40px 0 64px;
+}
+
+.lesson-page a {
+  color: var(--accent);
+}
+
+.card {
+  margin-top: 20px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+}

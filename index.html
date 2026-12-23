@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>前端 AI / Agent 课程</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="eyebrow">TypeScript / Node.js</p>
+      <h1>前端 AI / Agent 课程</h1>
+      <p class="lead">
+        按课更新。每上一课，就把笔记、代码和验收标准写进仓库，方便在其他电脑打开。
+      </p>
+      <p class="status">当前进度：尚未开课 · 下一课 D1 模型调用与结构化输出</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>第 1 周：先把机制讲清楚</h2>
+        <ol class="lessons">
+          <li>
+            <a href="./lessons/d1.html">
+              <strong>D1 模型调用与结构化输出</strong>
+              <span>Message、Context、Structured Output · 手写一次模型调用，输出可校验 JSON</span>
+            </a>
+          </li>
+          <li>
+            <a href="./lessons/d2.html">
+              <strong>D2 Tool Calling 与 Agent Loop</strong>
+              <span>工具注册、执行、结果回填、停止条件 · 不用框架，手写最小 Agent Loop</span>
+            </a>
+          </li>
+          <li>
+            <a href="./lessons/d3.html">
+              <strong>D3 LangGraph 状态图</strong>
+              <span>State、Node、Edge、循环、Checkpoint · 把 D2 的 Loop 改写成可中断的图</span>
+            </a>
+          </li>
+          <li>
+            <a href="./lessons/d4.html">
+              <strong>D4 MCP 与 Skills</strong>
+              <span>JSON-RPC、Stdio、Tools / Resources / Prompts · 写一个只读仓库信息的 MCP Server</span>
+            </a>
+          </li>
+          <li>
+            <a href="./lessons/d5.html">
+              <strong>D5 Harness 与失败恢复</strong>
+              <span>Planning、Retry、HITL、权限 · 给 Agent 加上重试、人工确认和工具白名单</span>
+            </a>
+          </li>
+          <li>
+            <a href="./lessons/d6.html">
+              <strong>D6 Verification 与 Context</strong>
+              <span>测试闭环、仓库上下文、评估样本 · 生成代码必须过测试，失败则回修</span>
+            </a>
+          </li>
+          <li>
+            <a href="./lessons/d7.html">
+              <strong>D7 独立验收</strong>
+              <span>口述执行过程，对照 JD 讲边界 · 关闭教程，独立完成迷你交付 Agent</span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>第 2–8 周：持续补齐</h2>
+        <ul class="weeks">
+          <li><strong>第 2 周</strong> 补牢 LLM / Prompt / Structured Output。能讲清幻觉、上下文污染、结构化失败。</li>
+          <li><strong>第 3 周</strong> LangChain 模型、Tools、Agent。能不用文档写出 Tool 调用链。</li>
+          <li><strong>第 4 周</strong> LangGraph 深入与长任务。Checkpoint、恢复、条件分支。</li>
+          <li><strong>第 5 周</strong> Repository Context / RAG。按任务检索代码、规范和 ADR。</li>
+          <li><strong>第 6 周</strong> MCP / Skills / CLI 工具链。自己做 Server，并接到 Agent。</li>
+          <li><strong>第 7 周</strong> Harness、权限、人工审批。长任务可暂停、可恢复、可追责。</li>
+          <li><strong>第 8 周</strong> Verification、Evaluation、指标。用样本集评估生成代码质量。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>实践项目</h2>
+        <p>
+          Frontend Delivery Agent：用 TypeScript / Node 把需求理解、计划、改代码、跑测试、失败回修串成一条可验证的交付链路。
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
